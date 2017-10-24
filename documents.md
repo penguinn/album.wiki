@@ -64,7 +64,7 @@
 #### 获取当前用户 ####
 
 - url  
-**/common/auth/user/get**
+**/common/auth/get**
 
 - method  
 **get**
@@ -93,7 +93,7 @@
 #### 修改密码 ####
 
 - url  
-**/common/auth/user/changepassword**
+**/common/auth/changepassword**
 
 - method  
 **post**
