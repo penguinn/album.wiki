@@ -43,23 +43,17 @@
 
 - param  
 
-| 字段 | 类型 | 说明 |
-| --- | --- | --- |
-| username | string | 用户名 |
-| password | string | 密码 |
+| 字段 | 类型 | 是否必填 | 说明 |
+| --- | --- | --- | --- |
+| username | string | 是 | 用户名 |
+| password | string | 是 | 密码 |
 
 - response
 
 ```json
 {
     "data": {
-        "id": 299,
-        "username": "姓名",
-        "hospitalID": 1,
-        "avatar": "http://www.baidu.com",
-        "roleID": 1,
-        "roleName": "测试",
-        "loginTime": 1508813164,
+        "userID": 299,
     },
     "errcode": 0,
     "errmsg": "success"
@@ -98,7 +92,6 @@
 
 - param  
 
-
 - response
 
 ```json
@@ -127,10 +120,10 @@
 
 - param  
 
-| 字段 | 类型 | 说明 |
-| --- | --- | --- |
-| password | string | 密码 |
-| newPassword | string | 新密码 |
+| 字段 | 类型 | 是否必传 | 说明 |
+| --- | --- | --- | --- |
+| password | string | 是 | 密码 |
+| newPassword | string | 是 | 新密码 |
 
 - response
 
