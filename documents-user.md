@@ -16,24 +16,17 @@
 
 - param  
 
-| 字段 | 类型 | 说明 |
-| --- | --- | --- |
-| username | string | 用户名 |
-| password | string | 密码 |
+| 字段 | 类型 | 是否必传 | 说明 |
+| --- | --- | --- | --- |
+| username | string | 是 | 用户名 |
+| password | string | 是 | 密码 |
+| authCode | string | 是 | 图形验证码 |
 
 - response
 
 ```json
 {
-    "data": {
-        "id": 299,
-        "username": "姓名",
-        "hospitalID": 1,
-        "avatar": "http://www.baidu.com",
-        "roleID": 1,
-        "roleName": "测试",
-        "loginTime": 1508813164,
-    },
+    "data": true,
     "errcode": 0,
     "errmsg": "success"
 }
