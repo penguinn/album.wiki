@@ -2,7 +2,7 @@
 - [注册](#signin)
 - [登录](#login)
 - [退出](#logout)
-- [获取当前用户](#current-user)
+- [获取当前用户](#current-user)(还没有写)
 - [修改密码](#change-password)
 
 <a name="signin"></a>
